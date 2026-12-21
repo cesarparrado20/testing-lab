@@ -150,10 +150,6 @@ docker compose run --rm lab pytest tests/test_state_machine.py -k TestDeposit -q
 
 La traza intenta completar un depósito nuevo. `DID NOT RAISE` indica que faltó el rechazo esperado.
 
-## Ejemplos retirados
-
-Los doce escenarios anteriores y sus pruebas se conservan en [deprecated/examples.zip](deprecated/examples.zip) solo como referencia histórica. Quedan fuera de la instalación, de Pytest y de los servicios de Docker Compose.
-
 ## Referencias oficiales
 
 Consulta [la guía de Hypothesis](https://hypothesis.readthedocs.io/en/latest/) y su [guía de Stateful Testing](https://hypothesis.readthedocs.io/en/latest/stateful.html), [la ejecución de pruebas con Pytest](https://docs.pytest.org/en/stable/how-to/usage.html) y las guías de Slidev sobre [modo presentador](https://sli.dev/guide/ui), [fragmentos de archivos](https://sli.dev/features/import-snippet) y [Shiki Magic Move](https://sli.dev/features/shiki-magic-move).
