@@ -1,0 +1,81 @@
+:root {
+  --mint: #55f3d6;
+  --purple: #be9bff;
+  --blue: #619bff;
+  --red: #ff819c;
+  --soft: #bccae3;
+  --line: #334364;
+  --mono: 'IBM Plex Mono', monospace;
+  --slidev-code-font-family: var(--mono);
+  --slidev-code-font-size: 17px;
+  --slidev-code-line-height: 1.58;
+}
+.slidev-layout {
+  position: relative;
+  overflow: hidden;
+  padding: 46px 66px;
+  color: #f4f7ff;
+  background: radial-gradient(ellipse at 100% 0%, #1b2251, transparent 52%), #070d1e;
+  font: 500 22px/1.45 'Space Grotesk Variable', sans-serif;
+}
+.slidev-layout h1 {
+  font: 650 43px/1.1 'Space Grotesk Variable', sans-serif;
+  margin: 13px 0 30px;
+  letter-spacing: -1.8px;
+  color: #f4f7ff;
+}
+.slidev-layout p, .slidev-layout h1 + p {line-height: 1.4; margin: 16px 0; color:var(--soft);opacity:1}
+.slidev-layout strong {color:var(--mint); font-weight:600}
+.slidev-layout p code, .slidev-layout td code {color:var(--purple); background:none; font:500 .91em var(--mono)}
+.kicker, .source, .folio, .demo small {
+  font: 500 14px/1.4 var(--mono); letter-spacing: 1.4px;
+}
+.kicker {color: var(--mint); text-transform: uppercase}
+.kicker:before {content:""; display:inline-block; width:26px; height:3px; background:currentColor; margin:0 12px 4px 0}
+.source {color:var(--purple); margin: 12px 0}
+.folio {position:absolute; bottom:19px; left:66px; right:66px; color:#93a7c8; font-size:12px; display:flex; align-items:center; gap:18px; pointer-events:none}
+.folio div {background:#202e4b; flex:1}
+.folio i {display:block; height:2px; background:linear-gradient(90deg,#458cff,#a271ff); transition:width .3s}
+.slidev-layout .slidev-code {padding:15px 20px; background:#0d172b!important; border-left:3px solid var(--blue); border-radius:0 8px 8px 0}
+.slidev-layout .slidev-code code {font-family:var(--mono)}
+.space {position:absolute; width:535px; right:-24px; top:0; mask-image:linear-gradient(90deg,transparent,#000 32%)}
+.hero {position:relative; padding-top:50px}
+.hero h1 {font-size:77px; line-height:1; letter-spacing:-4px; margin:32px 0}
+.hero h1 span {color:var(--mint)}
+.hero p {font-size:23px; width:490px}
+.big {font-size:45px; line-height:1.25; width:90%; letter-spacing:-1.4px; margin:50px 0 35px}
+.flow {display:flex; justify-content:space-between; align-items:center; margin:68px 0 54px; font-size:27px}
+.flow b {font-weight:500; color:var(--mint); border-bottom:2px solid var(--blue); padding:14px 0}
+.flow i {color:var(--purple); font-style:normal; transition:opacity .25s}
+.flow i:has(+ .slidev-vclick-hidden) {opacity:0}
+.flow b.bad, .demo strong.bad {color:var(--red)}
+.slidev-layout .slidev-code .line.slidev-code-dishonored {opacity:.6}
+.slidev-layout table {width:100%; font-size:21px}
+.slidev-layout tr {border-color:var(--line)}
+.slidev-layout th, .slidev-layout td {padding:13px 5px}
+.slidev-layout th {color:var(--mint);font-weight:500}
+.slidev-layout td:first-child {color:var(--purple); width:32%}
+.demo {font-size:20px; position:relative}
+.demo small {color:var(--soft); letter-spacing:.6px;display:block;margin-bottom:8px}
+.controls,.meters,.lineup {display:flex; align-items:center; gap:12px; flex-wrap:wrap}
+.controls {margin:20px 0}
+.demo button {
+  font:600 17px 'Space Grotesk Variable'; color:#f4f7ff; background:#18284a; padding:10px 16px;
+  border:1px solid #4465a0; border-radius:8px; cursor:pointer; transition:background .18s, transform .18s;
+}
+.demo button:first-child {background:#335fe4; border-color:#619bff}
+.demo button:hover {background:#5342bb;transform:translateY(-2px)}
+.demo button:disabled {opacity:.5;cursor:default}
+.demo label {font-size:17px; color:var(--soft);display:flex;align-items:center;gap:9px}
+.demo input {accent-color:var(--mint)}
+.demo input[type=checkbox] {width:18px;height:18px}
+.meters {justify-content:space-between;margin:22px 0; text-align:center}
+.meters>div {flex:1; font:500 48px var(--mono); padding:14px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+.demo .ok,.ok {color:var(--mint)}
+.demo .bad,.bad {color:var(--red)}
+.demo output {display:block; font:500 19px/1.5 var(--mono); margin-top:12px}
+.chip {display:inline-block; padding:4px 10px; border:1px solid currentColor; border-radius:5px; font:500 17px var(--mono); animation:enter .32s ease-out}
+.lineup {min-height:50px; font-family:var(--mono);font-size:18px}
+.lineup>span:first-child {min-width:158px;color:var(--soft)}
+@keyframes enter {from {opacity:0; transform:translateY(9px)}}
+@media (prefers-reduced-motion:reduce) { .demo * {animation:none!important;transition:none!important} }

@@ -1,0 +1,20 @@
+services:
+  lab:
+    build: .
+    volumes:
+      - ./src:/lab/src
+      - ./tests:/lab/tests
+      - ./pyproject.toml:/lab/pyproject.toml:ro
+      - examples:/lab/.hypothesis
+  slides:
+    build: ./slides
+    ports:
+      - "127.0.0.1:3030:3030"
+    volumes:
+      - ./slides:/lab/slides
+      - dependencies:/lab/slides/node_modules
+      - ./src:/lab/slides/lab/src:ro
+      - ./tests:/lab/slides/lab/tests:ro
+volumes:
+  dependencies:
+  examples:

@@ -1,0 +1,22 @@
+{
+  "name": "hypothesis-lab-slides",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "slidev --remote --bind 0.0.0.0 --port 3030",
+    "build": "slidev build"
+  },
+  "dependencies": {
+    "@slidev/cli": "53.5.1",
+    "@slidev/theme-default": "0.25.0",
+    "@shikijs/magic-move": "4.6.1",
+    "@fontsource-variable/space-grotesk": "5.2.5",
+    "@fontsource/ibm-plex-mono": "5.2.5",
+    "vue": "3.5.47",
+    "typescript": "5.9.3"
+  }
+}
